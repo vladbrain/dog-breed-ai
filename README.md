@@ -11,7 +11,6 @@ The goal of this project was not just to train a model, but to build a **small e
 * **121 classes**: 120 dog breeds + `not_a_dog`
 * Transfer learning with **ResNet50 (ImageNet pretrained)**
 * Two-stage training:
-
   * baseline training (classifier head)
   * fine-tuning (last ResNet block)
 * Confidence-based rejection for non-dog images
@@ -65,23 +64,33 @@ python3 -m venv .venv
 source .venv/bin/activate
 ```
 
+---
+
 ### 2) Install dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 3) Download model weights
+---
 
-Model weights are **not included** in this repository.
+### 3) Model weights
 
-Place your checkpoint here:
+Trained model weights are available via **GitHub Releases**:
+
+[https://github.com/vladbrain/dog-breed-ai/releases](https://github.com/vladbrain/dog-breed-ai/releases)
+
+Download the weights and place them into:
 
 ```text
-models/best_model_finetuned_acc_0.9936.pth
+models/
 ```
 
-The model path can be changed directly in the Streamlit sidebar if needed.
+Recommended checkpoint:
+
+* `best_model_finetuned_acc_0.9936.pth`
+
+---
 
 ### 4) Run Streamlit
 
@@ -107,6 +116,8 @@ data/
     └── not_a_dog/
 ```
 
+---
+
 ### Stage 1 — Baseline training
 
 ```bash
@@ -123,6 +134,8 @@ Output:
 ```text
 models/best_model_acc_0.969.pth
 ```
+
+---
 
 ### Stage 2 — Fine-tuning
 
@@ -186,8 +199,10 @@ Results depend on dataset quality and image conditions.
 
 ---
 
-## 👤 Author
+## 👤 Author  
 
-**Vladimir Amzaiants**
-GitHub: **@vladbrain**
+**Vladimir Amzaiants**  
+GitHub: **@vladbrain**  
 On a mission to become a **ML / AI engineer pro** 💪
+
+
