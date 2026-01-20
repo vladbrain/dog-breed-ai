@@ -1,0 +1,46 @@
+
+# Python / bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+venv/
+.venv/
+
+# Data & model artifacts 
+data/
+models/*.pth
+models/*.pt
+models/*.onnx
+models/*.ckpt
+
+# Optional training artifacts
+runs/
+logs/
+wandb/
+checkpoints/
+lightning_logs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Packaging / builds
+build/
+dist/
+*.egg-info/
+
+# Testing / tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
